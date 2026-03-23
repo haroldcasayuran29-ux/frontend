@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCC Basketball Team</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <!-- Header -->
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <h1 class="display-5 fw-bold text-dark">HCC Basketball Team</h1>
+                <p class="text-muted">Manage basketball player records efficiently</p>
+            </div>
+        </div>
+
+        <!-- Form Section -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8 col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-danger text-white">
+                        <h5 class="mb-0"><i class="bi bi-person-plus me-2"></i>Player Information</h5>
+                    </div>
+                    <div class="card-body">
+                        <form id="employeeForm">
+                            <input type="hidden" name="ID" id="ID">
+                            
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="full_name" class="form-label fw-semibold">Full Name</label>
+                                    <input type="text" class="form-control" name="full_name" id="full_name" placeholder="Enter full name">
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="jersey_number" class="form-label fw-semibold">Jersey Number</label>
+                                    <input type="text" class="form-control" name="jersey_number" id="jersey_number" placeholder="Enter jersey number">
+                                </div>
+
+                                <div class="col-md-8">
+                                    <label for="team_name" class="form-label fw-semibold">Team Name</label>
+                                    <input type="text" class="form-control" name="team_name" id="team_name" placeholder="Enter team name">
+                                </div>
+
+                                <div class="col-md-8">
+                                    <label for="height_average" class="form-label fw-semibold">Height Average</label>
+                                    <input type="text" class="form-control" name="height_average" id="height_average" placeholder="Enter height average">
+                                </div>
+                                
+                                <div class="col-md-4">
+                                    <label for="position" class="form-label fw-semibold">Position</label>
+                                    <select class="form-select" name="position" id="position">
+                                        <option value="Point Guard">Point Guard</option>
+                                        <option value="Shooting Guard">Shooting Guard</option>
+                                        <option value="Small Forward">Small Forward</option>
+                                        <option value="Power Forward">Power Forward</option>
+                                        <option value="Center">Center</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                                <button type="button" class="btn btn-secondary" id="add">
+                                    <i class="bi bi-plus-circle me-2"></i>Add Player
+                                </button>
+                                <button type="button" class="btn btn-warning text-dark" id="upt">
+                                    <i class="bi bi-pencil-square me-2"></i>Update
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Table Section -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow">
+                    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0"><i class="bi bi-table me-2"></i>Player Records</h5>
+                        <span class="badge bg-light text-dark" id="recordCount">Loading...</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover table-striped mb-0 align-middle">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th scope="col" class="ps-4">ID</th>
+                                        <th scope="col">Full Name</th>
+                                        <th scope="col">Jersey Number</th>
+                                        <th scope="col">Position</th>
+                                        <th scope="col">Team Name</th>
+                                        <th scope="col">Height Average</th>
+                                        <th scope="col" class="text-center">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="content">
+                                    <!-- Data will be populated here by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card-footer text-muted text-center">
+                        <small>Click <i class="bi bi-pencil-square text-warning"></i> to edit or <i class="bi bi-trash text-danger"></i> to delete</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Your Original Script -->
+    <script src="script.js"></script>
+</body>
+</html>
